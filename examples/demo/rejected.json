@@ -1,0 +1,61 @@
+[
+  {
+    "index": 3,
+    "candidate": {
+      "record": {
+        "id": "LAB-103",
+        "title": "Unclassified room",
+        "category": "chemistry",
+        "capacity": 8,
+        "retired_at": null
+      },
+      "provenance": {
+        "source_url": "https://example.test/labs",
+        "row": 3,
+        "adapter": "article.record-v1",
+        "html_sha256": "9209c5ce51ca7101b78faac3c6cb51fd7f0fbe650148d5f910d6d7ef16606081"
+      }
+    },
+    "errors": [
+      {
+        "path": "/category",
+        "validator": "enum",
+        "message": "'chemistry' is not one of ['optics', 'robotics']"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "candidate": {
+      "record": {
+        "id": "LAB-104",
+        "category": "optics",
+        "capacity": "many",
+        "retired_at": "2026-02-30"
+      },
+      "provenance": {
+        "source_url": "https://example.test/labs",
+        "row": 4,
+        "adapter": "article.record-v1",
+        "html_sha256": "9209c5ce51ca7101b78faac3c6cb51fd7f0fbe650148d5f910d6d7ef16606081"
+      }
+    },
+    "errors": [
+      {
+        "path": "/capacity",
+        "validator": "type",
+        "message": "'many' is not of type 'integer'"
+      },
+      {
+        "path": "/retired_at",
+        "validator": "format",
+        "message": "'2026-02-30' is not a 'date'"
+      },
+      {
+        "path": "/",
+        "validator": "required",
+        "message": "'title' is a required property"
+      }
+    ]
+  }
+]

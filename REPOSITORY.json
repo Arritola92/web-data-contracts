@@ -1,0 +1,11 @@
+{
+  "name": "web-data-contracts",
+  "description": "Validate collected web records against JSON Schema, preserve provenance, and separate accepted rows from review items with reproducible local fixtures.",
+  "topics": [
+    "json-schema",
+    "data-validation",
+    "web-scraping",
+    "python",
+    "data-quality"
+  ]
+}

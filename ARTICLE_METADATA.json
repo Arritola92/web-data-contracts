@@ -1,0 +1,20 @@
+{
+  "title": "Validate web data contracts before records reach downstream jobs",
+  "meta_title": "Validate web data contracts before records reach downstream jobs",
+  "description": "Validate collected web records against JSON Schema, preserve provenance, and separate accepted rows from review items with reproducible local fixtures.",
+  "keywords": [
+    "web data contracts",
+    "json schema validation",
+    "scraped data quality",
+    "record provenance"
+  ],
+  "slug": "web-data-contracts",
+  "author": "repository-owner",
+  "date": "2026-12-28",
+  "cover_alt": "",
+  "canonical_url": "",
+  "status": "draft",
+  "article_file": "README.md",
+  "content_type": "English GitHub pipeline tutorial",
+  "service_execution": "Authenticated collection unrun; original local fixtures and loopback SDK contract tests only."
+}

@@ -1,0 +1,13 @@
+{
+  "origin": "original-fictional-local-fixture",
+  "pages": [
+    {
+      "url": "https://example.test/labs",
+      "html": "labs.html",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "record": {
+      "id": "LAB-101",
+      "title": "Optics bench",
+      "category": "optics",
+      "capacity": 6,
+      "retired_at": null
+    },
+    "provenance": {
+      "source_url": "https://example.test/labs",
+      "row": 1,
+      "adapter": "article.record-v1",
+      "html_sha256": "9209c5ce51ca7101b78faac3c6cb51fd7f0fbe650148d5f910d6d7ef16606081"
+    }
+  },
+  {
+    "record": {
+      "id": "LAB-102",
+      "title": "Robot cell",
+      "category": "robotics",
+      "capacity": 4,
+      "retired_at": "2026-06-30"
+    },
+    "provenance": {
+      "source_url": "https://example.test/labs",
+      "row": 2,
+      "adapter": "article.record-v1",
+      "html_sha256": "9209c5ce51ca7101b78faac3c6cb51fd7f0fbe650148d5f910d6d7ef16606081"
+    }
+  }
+]
